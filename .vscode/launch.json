@@ -1,0 +1,29 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "Run Main",
+      "request": "launch",
+      "mainClass": "Main",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "classPaths": [
+        "$Auto",
+        "${workspaceFolder}/lib/mysql-connector-j.jar"
+      ]
+    },
+    {
+      "type": "java",
+      "name": "Run TestConnection",
+      "request": "launch",
+      "mainClass": "TestConnection",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "classPaths": [
+        "$Auto",
+        "${workspaceFolder}/lib/mysql-connector-j.jar"
+      ]
+    }
+  ]
+}

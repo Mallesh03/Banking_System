@@ -1,0 +1,26 @@
+# Compiled output
+out/
+bin/
+build/
+target/
+*.class
+
+# IDE metadata
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+
+# OS clutter
+.DS_Store
+Thumbs.db
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Optional: ignore local database driver if you prefer users to download it themselves
+# lib/*.jar
